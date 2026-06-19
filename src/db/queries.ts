@@ -1,7 +1,8 @@
 import type { UUID } from "crypto";
+import { desc, eq } from "drizzle-orm";
+
 import { db } from "./db";
 import { todosTable, usersTable } from "./schema";
-import { desc, eq } from "drizzle-orm";
 
 export type NewTodo = {
   userId: UUID;
